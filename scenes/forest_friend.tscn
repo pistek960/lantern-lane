@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Script" path="res://scripts/forest_friend.gd" id="1_friend"]
+[ext_resource type="Texture2D" path="res://assets/art/forest_friend.svg" id="2_friend_art"]
+
+[node name="ForestFriend" type="Node2D"]
+script = ExtResource("1_friend")
+
+[node name="Sprite" type="Sprite2D" parent="."]
+texture = ExtResource("2_friend_art")
+scale = Vector2(0.42, 0.42)
