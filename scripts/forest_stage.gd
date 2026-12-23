@@ -170,6 +170,40 @@ func _configure_stage() -> void:
 			]
 			log_positions = [Vector2(750.0, 760.0), Vector2(1660.0, 920.0), Vector2(2315.0, 745.0)]
 			puddle_positions = [Vector2(410.0, 905.0), Vector2(1170.0, 1025.0), Vector2(2730.0, 1000.0)]
+		3:
+			stage_title = "Starfall Hollow"
+			world_size = Vector2(4100.0, 2350.0)
+			player_start = Vector2(150.0, 1180.0)
+			home_position = Vector2(3890.0, 950.0)
+			ground_color = Color("#252b43")
+			foliage_color = Color("#33364f")
+			path_colors = [Color("#514b62"), Color("#827888"), Color("#b09a9c"), Color("#e1c4b1", 0.48)]
+			route_points = PackedVector2Array([
+				Vector2(150.0, 1180.0), Vector2(360.0, 1080.0), Vector2(540.0, 880.0),
+				Vector2(770.0, 770.0), Vector2(1010.0, 815.0), Vector2(1240.0, 980.0),
+				Vector2(1480.0, 1140.0), Vector2(1700.0, 1110.0), Vector2(1900.0, 940.0),
+				Vector2(2100.0, 760.0), Vector2(2325.0, 690.0), Vector2(2550.0, 810.0),
+				Vector2(2760.0, 990.0), Vector2(2990.0, 1140.0), Vector2(3230.0, 1170.0),
+				Vector2(3450.0, 1020.0), Vector2(3660.0, 870.0), Vector2(3890.0, 950.0)
+			])
+			lantern_positions = [
+				Vector2(540.0, 880.0), Vector2(1010.0, 815.0), Vector2(1480.0, 1140.0),
+				Vector2(2100.0, 760.0), Vector2(2550.0, 810.0), Vector2(2990.0, 1140.0),
+				Vector2(3660.0, 870.0)
+			]
+			friend_positions = [
+				Vector2(475.0, 800.0), Vector2(960.0, 920.0), Vector2(1410.0, 1050.0),
+				Vector2(2040.0, 850.0), Vector2(2490.0, 920.0), Vector2(2920.0, 1040.0),
+				Vector2(3590.0, 790.0)
+			]
+			log_positions = [
+				Vector2(760.0, 780.0), Vector2(1330.0, 1040.0), Vector2(1840.0, 980.0),
+				Vector2(2445.0, 770.0), Vector2(3150.0, 1130.0), Vector2(3530.0, 920.0)
+			]
+			puddle_positions = [
+				Vector2(370.0, 1160.0), Vector2(1140.0, 900.0), Vector2(1600.0, 1095.0),
+				Vector2(2225.0, 730.0), Vector2(2830.0, 1040.0), Vector2(3750.0, 925.0)
+			]
 		_:
 			stage_title = "Mosslight Meadow"
 			world_size = Vector2(2300.0, 1500.0)

@@ -18,7 +18,7 @@ func record_lantern_lit() -> void:
 
 
 func complete_stage() -> void:
-	if current_stage < 2:
+	if current_stage < 3:
 		current_stage += 1
 		lanterns_lit = 0
 		get_tree().change_scene_to_file("res://scenes/forest_stage.tscn")
