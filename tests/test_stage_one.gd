@@ -20,6 +20,17 @@ func _run_stage_test() -> void:
 	Input.action_release("move_right")
 	assert(player.global_position.x > start_position.x + 80.0, "Fox should walk smoothly with the move action.")
 
+	Input.action_press("hop")
+	await physics_frame
+	await physics_frame
+	Input.action_release("hop")
+	await process_frame
+	var visuals: Node2D = player.get_node("Visuals")
+	if visuals.position.y >= 0.0:
+		push_error("The hop action should lift the fox's visuals.")
+		quit(1)
+		return
+
 	var first_lantern := stage.get_node("MushroomLantern") as Node2D
 	player.global_position = first_lantern.global_position
 	var game_flow: Node = root.get_node("GameFlow")

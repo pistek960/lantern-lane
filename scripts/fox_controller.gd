@@ -23,6 +23,8 @@ var _firefly_count: int = 0
 func _ready() -> void:
 	motion_mode = CharacterBody2D.MOTION_MODE_FLOATING
 	fox_sprite.texture_filter = CanvasItem.TEXTURE_FILTER_LINEAR
+	for index in GameFlow.total_lanterns_lit:
+		add_firefly(index + 1)
 
 
 func _physics_process(delta: float) -> void:

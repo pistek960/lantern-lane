@@ -57,7 +57,7 @@ func _build_ending() -> void:
 	stack.add_child(message)
 
 	var total := Label.new()
-	total.text = "%d mushroom lanterns are glowing tonight." % GameFlow.lanterns_lit
+	total.text = "%d mushroom lanterns are glowing tonight." % GameFlow.total_lanterns_lit
 	total.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 	total.add_theme_font_size_override("font_size", 15)
 	total.add_theme_color_override("font_color", Color("#c0cbd0"))
